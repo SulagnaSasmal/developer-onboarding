@@ -319,9 +319,9 @@ The dashboard includes a **Send test event** button for each endpoint. Use it to
 
 ## Next steps
 
-- [Getting started](../getting-started.md) — Make your first API call
-- [Authentication guide](../authentication-guide.md) — Key types and secure storage
-- [Quickstart: Python](../quickstart/python.md) — Full ACH transfer walkthrough
+- [Getting started](getting-started.md) — Make your first API call
+- [Authentication guide](authentication-guide.md) — Key types and secure storage
+- [Quickstart: Python](quickstart/python.md) — Full ACH transfer walkthrough
 
 ---
 
